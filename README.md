@@ -1,6 +1,6 @@
 <img src="assets/banner-2026-11.jpg" alt="Vencur: RL environments for operations work" width="100%">
 
-*Replicating real work to train the AI economy.*
+*Making intelligence general.*
 
 **Verified RL environments built on realistic business software.**
 
@@ -24,6 +24,8 @@ end state of the software. No language model judges.
 | Environment | What the agent does | Public sample |
 |---|---|---|
 | OpsDesk Workforce | HR and staffing back office of a shift-based employer under German labour law. The agent plans and repairs rotas, handles swaps, sick calls and agency staff, and gets works-council approval. | [opsdesk-workforce-sample](https://github.com/vencur-ai/opsdesk-workforce-sample) |
+
+Latest result: Claude Opus 5.5 passes 2 of 20 expert attempts on OpsDesk Workforce. Details: https://getvencur.com/benchmark/
 
 ## Work with us
 
